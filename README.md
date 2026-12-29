@@ -10,7 +10,7 @@ Open to full-time backend and AI roles in Türkiye: remote, İstanbul, İzmir or
 | Project | What it does | Built with |
 |---|---|---|
 | [Purchasing Assistant](https://github.com/yigitcangirgin/purchasing-assistant) | Turns purchase requests written in Turkish into ERP orders. Nothing is saved until the user confirms. Two versions got 49 and 48 of 50 test tasks right. Demo video in the README. | Python, FastAPI, MCP |
-| [StokFatura](https://github.com/yigitcangirgin/stokfatura) | Purchasing, stock and invoicing for small businesses. Stock never goes negative under parallel sales. 138 tests. | C#, ASP.NET Core, SQL Server |
+| [Restockline](https://github.com/yigitcangirgin/stokfatura) | Purchasing, stock and invoicing for small businesses, with a web app in Turkish and English. Stock never goes negative under parallel sales. 450 automated tests. | C#, ASP.NET Core, SQL Server, React |
 | [Linefit](https://github.com/yigitcangirgin/ilanuyum) | Shows which requirements of a job post your CV covers. [Live demo](https://linefit.onrender.com) (first load can take a minute). | Python, FastAPI, PostgreSQL |
 
 ## Other work
